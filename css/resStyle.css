@@ -1,0 +1,120 @@
+*{
+            padding: 0;
+            margin: 0;
+            text-align: center;
+        }
+        .header,.navbar,.content,.footer,.he2{
+            display: flex;
+            justify-content: space-around;
+        }
+        .he2{
+            margin: auto 0;
+            width: 30%;
+            background-color: white;
+            color: black;
+            border-radius: 5px 0 0 5px;
+        }
+        .samazon{
+            padding: 0 80% 0 2%;
+            font-size: x-small;
+            
+        }
+        .header{
+            background-color: black;
+            color: white;
+            align-items: center;
+        }
+        .search{
+            background-color: orange;
+            color: black;
+            padding: 5px 10px;
+            border-radius: 0 5px 5px 0;
+        }
+        .all{
+            background-color: rgb(204, 202, 202);
+            font-size: 10px;
+            align-items: center;
+            padding: 0 5px;
+            border-radius: 5px 0 0 5px;
+
+        }
+        .navbar{
+            justify-content: space-between;
+            background-color: rgb(51, 51, 83);
+            padding: 1% 0;
+            color: white;
+        }
+        .navbar span{
+            font-size: small;
+            padding: 0 10px;
+        }
+        .he1>h3{
+            font-size: medium;
+            font-weight: 400;
+        }
+        .he1>h4{
+            font-size: x-small;
+            font-weight: 400;
+        }
+        .content>div{
+            background-color: aliceblue;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        .footer{
+            background-color: rgb(20, 20, 43);
+            color: white;
+        }
+        .footer>div>h4{
+            font-size: small;
+            font-weight: 400;
+            color: rgb(204, 202, 202);
+            text-align: left;
+        }
+        .footer>div>h3{
+            font-size: medium;
+            font-weight: 400;
+            text-align: left;
+            padding-bottom: 5px;
+        }
+        .footer>div{
+            padding: 10px;
+        }
+        .btt{
+            background-color: rgb(51, 51, 83);
+            color: white;
+            padding: 10px;
+        }
+        .content>div>h3{
+            font-size: medium;
+            padding-bottom: 10px;
+        }
+        .content>div>h4{
+            font-size: small;
+            color: rgb(185, 182, 182);
+            text-align: left;
+            padding-top: 5px;
+        }
+        .uni{
+            margin-right: 50px;
+        }
+        @media (max-width: 900px) {
+            .content,.footer{
+            display: flex;
+            flex-direction: column;
+            justify-content: space-around;
+            align-items: center;
+            }
+            .samazon{
+                padding: 0 50% 0 2%;
+            }
+            .footer>div>h4{
+                text-align: center;
+            }
+            .footer>div>h3{
+                text-align: center;
+            }
+            .uni{
+                display: none;
+            }
+        }

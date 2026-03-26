@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic CSS Styling</title>
+    <style>
+        *{
+            text-align: center;
+            margin: 0;
+        }
+        .container{
+            background-color: rgb(77, 2, 77);
+            color: black;
+            /* width: ; */
+            height: 100vh;
+        }
+        .simple{
+            background-color: gray;
+            color: white;
+            height: 600px;
+            padding: 20px;
+        }
+        .header{
+            background-color: rgb(46, 7, 46);
+            color: white;
+            padding: 5px;
+        }
+        span{
+            margin: 5px;
+        }
+        .about{
+            background-color: white;
+            color: black;
+            width: 70%;
+            margin: 5% auto;
+            border-radius: 5px;
+            padding: 10px;
+        }
+        .card{
+            border: 1px solid khaki;
+            background-color:beige;
+            display: inline-block;
+            margin: 10px;
+            border-radius: 5px;
+            padding: 10px;
+        }
+        .hi{
+            background-color: rgb(46, 7, 46);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>My Website</h1>
+        <div class="header">
+            <span>Home</span>
+            <span>About</span>
+            <span>Service</span>
+            <span>Contact</span>
+        </div>
+        <div class="simple">
+            <h2>Simple CSS Design</h2>
+            <div class="about">
+                <h3>About</h3>
+                <p>Intha website full la CSS basic styles mattum use panni create pannirukken. Units, box model, background and text styles mattum.</p>
+                <div class="card">
+                    <img src="./assets/f1.jpg" alt="food pic" width="250px" height="150px">
+                    <h4>Design</h4>
+                    <h4>Clean and simple layout</h4>
+                </div>
+                <div class="card">
+                    <img src="./assets/f2.jpg" alt="food pic" width="250px" height="150px">
+                    <h4>Basics</h4>
+                    <h4>Only CSS basics used</h4>
+                </div>
+                <div class="card">
+                    <img src="./assets/f3.jpg" alt="food pic" width="250px" height="150px">
+                    <h4>Perfect</h4>
+                    <h4>Beginner friendly</h4>
+                </div>
+            </div>
+            <h4 class="hi">CSS BASIC WEBSITE</h4>
+        </div>
+    </div>
+</body>
+</html>

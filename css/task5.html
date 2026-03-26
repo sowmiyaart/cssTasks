@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 5</title>
+    <style>
+        *{
+            margin: 0%;
+            padding: 0%;
+        }
+        .container{
+            width: 100%;
+            height: 100vh;
+        }
+        .container,.mainbar,.sub1,.sub2,.sub3{
+            display: flex;
+        }
+        .mainbar{
+            flex-direction: column;
+            background-color: rgb(63, 11, 63);
+            width: 88%;
+            justify-content: space-around;
+        }
+        .sidebar{
+            height: 100vh;
+            width: 12%;
+            padding: 1%;
+        }
+        .sub1,.sub2,.sub3{
+            /* background-color: white; */
+            justify-content: space-around;
+            border-radius: 10px;
+        }
+        .p2{
+            /* margin: %; */
+            width: 30%;
+            background-color: white;
+            padding: 10px;
+            border-radius: 10px;
+            text-align: center;
+        }
+        .p3{
+            background-color: white;
+            width: 45%;
+            border-radius: 10px;
+            padding: 2%;
+        }
+        .sub1{
+            background-color: white;
+            width: 95%;
+            display: flex;
+            margin:  0 auto;
+            padding: 2% 0;
+            justify-content: space-evenly;
+        }
+        .sub2,.sub3{
+            width: 95%;
+            margin: 0 auto;
+            justify-content: space-between;
+        }
+        .dark{
+            background-color: rgb(201, 195, 195);
+        }
+        .grey{
+            background-color: rgb(238, 231, 231)
+        }
+        .sidebar>div{
+            padding: 8% 20%;
+            margin: 5% 0;
+            /* text-align: left; */
+            /* padding: 5% 10%; */
+            /* width: 90%; */
+            
+        }
+        .sidebar>h2::first-letter,.p2>h1{
+            color: rgba(255, 0, 64, 0.877);
+        }
+        .sidebar>h2::first-letter{
+            font-size: 30px;
+            font-weight: bolder;
+        }
+        .sidebar>h2{
+            text-align: center;
+            padding: 10% 0;
+            font-size: 25px;
+        }
+        .comment{
+            border: 2px solid black;
+            padding: 2px;
+            margin: 3px;
+            border-radius: 5px;
+            opacity: 60%;
+            margin-top: 2%;
+        }
+        .emt{
+            background-color: rgb(192, 7, 53);
+        }
+        .hi{
+            /* opacity: 60%; */
+            font-weight:500;
+            font-size: medium;
+            padding: 5px 3px;
+            /* margin: 2%; */
+        }
+        .hello{
+            margin: 5px 0;
+
+        }
+        .bold,.title{
+            font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+        .bt{
+            background-color:  rgb(63, 11, 63);
+            color: white;
+            display: inline-block;
+            padding: 7px 20px;
+            font-size: smaller;
+            margin: 2%;
+            border-radius: 20px;
+        }
+        .s11{
+            /* padding-left: 20%; */
+            width: 50%;
+            margin: 1% 0 1% 30px;
+        }
+        .s11>p{
+            margin: 1% 0;
+        }
+        .s11>h1{
+            font-size: xx-large;
+            font-family:Georgia, 'Times New Roman', Times, serif;
+        }
+        img{
+            border: 2px solid  rgb(63, 11, 63);
+            border-radius: 50%;
+            display: inline;
+        }
+        .s12{
+            display: flex;
+            width: 50%;
+            /* margin-left: 30%; */
+        }
+        .title{
+            color:rgb(21, 221, 21);
+            margin: 7% 40% 0 0;
+            font-size: 35px;
+            font-weight: bolder;
+            
+        }
+        .s>p{
+            margin: 2% 0;
+        }
+        .s>h1{
+            background-color: rgb(192, 7, 53);
+            border-radius: 5px;
+            color: rgb(192, 7, 53);
+            
+        }
+        .mainbar>h1{
+            color: white;
+            font-size: small;
+            text-align: center;
+            font-style: italic;
+            font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            font-weight: 500;
+
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="sidebar">
+            <h2>Green Apple</h2>
+            <div class="grey">Dashboard</div>
+            <div class="dark">Profile</div>
+            <div class="grey">Projects</div>
+            <div class="dark">Messages</div>
+        </div>
+        <div class="mainbar">
+            <div class="sub1">
+                <div class="s11">
+                    <h1>Flexbox Mega UI</h1>
+                    <p>Pure Flex layout with modern website structure.</p>
+                    <div class="bt">Explore</div>
+                    <div class="bt">Contact</div>
+                </div>
+                <div class="s12">
+                    <div class="title">Green Apple</div>
+                    <img src="./assets/green apple.jpg" alt="green apple pic" width="100px" height="100px">
+                </div>
+            </div>
+            <div class="sub2">
+                <div class="p2">
+                    <h1>12+</h1>
+                    <h4>Projects</h>
+                </div>
+                <div class="p2">
+                    <h1>8+</h1>
+                    <h4>Skills</h4>
+                </div>
+                <div class="p2">
+                    <h1>5+</h1>
+                    <h4>Years</h4>
+                </div>
+            </div>
+            <div class="sub3">
+                <div class="p3">
+                    <h3 class="bold">Flex Post One</h3>
+                    <p class="hello">Learning advanced flex layouts.</p>
+                    <h3 class="grey hi">Flex Direction</h3>
+                    <h3 class="dark hi">Justify Content</h3>
+                    <h3 class="grey hi">Align Items</h3>
+                    <div class="comment hi">Comment</div>
+                </div>
+                <div class="p3 s">
+                    <h3 class="bold">Flex Post Two</h3>
+                    <p>Sidebar + content structure.</p>
+                    <h1>h</h1>
+                </div>
+            </div>
+            <h1>2026 Flex Split Mega Project</h1>
+        </div>
+    </div>
+</body>
+</html>
